@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Kotlin
+.kotlin/
+
+# Local Android SDK configuration
+local.properties
+
+# Native build outputs
+.externalNativeBuild/
+.cxx/
+
+# Generated outputs and diagnostics
+captures/
+*.apk
+*.aab
+*.hprof
+*.log
+
+# Signing keys and local secrets
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+key.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Legacy database - excluded from public repository
+/app/assets/sewu_rekap_import_2025_10_2026_10.json
+/app/src/main/assets/sewu_rekap_import_2025_10_2026_10.json
+
+# Private community photo - pending publication permission
+/design/brand-assets/originals/pasar_pring_sewu_community_photo_original.webp
