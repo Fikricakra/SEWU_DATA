@@ -1,39 +1,145 @@
-# SEWU DATA — Android Application
+# SEWU DATA
 
-Aplikasi manajemen operasional Pasar Pring Sewu untuk pencatatan transaksi pedagang, data pedagang, kehadiran, statistik, dan laporan.
+**Market Operational Management Android Application**
 
-## Teknologi
-- Kotlin
-- Jetpack Compose
-- MVVM
-- Room Database
-- Gradle Kotlin DSL
+SEWU DATA is an Android application designed to support market operational management, particularly for trader administration, transaction recording, attendance tracking, statistics, and financial reporting.
 
-## Versi proyek
-- **Version name:** `2.0.4`
-- **Version code:** `7`
-- **Application ID:** `com.example.sewu_data.batch2`
-- **Minimum SDK:** API 24
-- **Target SDK:** API 37
+Built with modern Android development technologies, the application focuses on structured data management, a consistent user interface, and reliable local data persistence.
 
-## Menjalankan proyek
-1. Buka folder repository ini melalui Android Studio.
-2. Pastikan Android SDK yang sesuai sudah terpasang.
-3. Tunggu Gradle Sync selesai.
-4. Pilih emulator/perangkat Android, lalu jalankan konfigurasi `app`.
+\<p align="center">
+&#x20; \<img src="app/src/main/res/drawable-nodpi/sewu_app_icon.webp" width="110" alt="SEWU DATA App Icon" />
+\</p>
 
-## Dokumentasi
-- [Dokumentasi fungsi dan pengujian](docs/DOCUMENTATION.md)
-- [Panduan impor data historis](docs/IMPORT_DATA.md)
-- [Design system dan riwayat UI/UX](docs/DESIGN_SYSTEM.md)
-- [Catatan pengembangan](docs/DEVELOPMENT_HISTORY.md)
-- [Riwayat perubahan](CHANGELOG.md)
+## Key Features
 
-## Data dan keamanan
-- Data aplikasi disimpan secara lokal menggunakan Room Database.
-- Kredensial demo, jika digunakan, hanya untuk demonstrasi lokal dan bukan untuk produksi.
-- Jangan commit signing key (`.jks`/`.keystore`), password, token, atau file konfigurasi lokal.
-- Untuk pembaruan aplikasi yang sudah terpasang, gunakan signing key yang sama dengan rilis sebelumnya.
+- **Dashboard** — Overview of market operational information.
+- **Trader Management** — Manage trader records and information.
+- **Transaction Recording** — Record weekly trader transactions.
+- **Attendance Management** — Track trader attendance records.
+- **Transaction History** — Review previously recorded transactions.
+- **Statistics** — Present operational and financial data.
+- **Reports** — Generate and export operational reports.
+- **Local Database** — Store application data locally using Room Database.
 
-## Status rilis
-Source code ini menggunakan konfigurasi versi `2.0.4`. APK Release harus dibangun dan ditandatangani melalui Android Studio/Gradle pada lingkungan pengembang.
+## Technology Stack
+
+| Technology        | Purpose                      |
+| ----------------- | ---------------------------- |
+| Kotlin            | Primary programming language |
+| Jetpack Compose   | Native Android UI            |
+| MVVM              | Application architecture     |
+| Room Database     | Local data persistence       |
+| Kotlin Coroutines | Asynchronous operations      |
+| Gradle Kotlin DSL | Build configuration          |
+
+## Architecture
+
+The application uses the Model-View-ViewModel (MVVM) architectural pattern.
+
+```text
+SEWU_DATA
+│
+├── UI Layer
+│   ├── Screens
+│   ├── Components
+│   └── Navigation
+│
+├── ViewModel Layer
+│   └── State Management
+│
+└── Data Layer
+    ├── Repository
+    ├── DAO
+    ├── Entities
+    └── Room Database
+```
+
+This structure separates the user interface, application logic, and data management to improve maintainability.
+
+## Project Structure
+
+```text
+SEWU_DATA/
+├── app/
+│   └── src/
+│       ├── main/
+│       │   ├── java/com/example/sewu_data/
+│       │   │   ├── data/
+│       │   │   └── ui/
+│       │   ├── res/
+│       │   └── AndroidManifest.xml
+│       └── test/
+├── design/
+├── docs/
+├── gradle/
+├── build.gradle.kts
+├── settings.gradle.kts
+└── README.md
+```
+
+## Getting Started
+
+### Requirements
+
+- Android Studio
+- Android SDK API 37
+- JDK compatible with the project's Gradle configuration
+- Android Emulator or physical Android device
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Fikricakra/SEWU_DATA.git
+```
+
+2. Open the project in Android Studio.
+
+3. Wait for Gradle Sync to complete.
+
+4. Select an emulator or connected Android device.
+
+5. Run the `app` configuration.
+
+## Documentation
+
+Additional project documentation is available in the `docs/` directory.
+
+- [Application Documentation](docs/DOCUMENTATION.md)
+- [Historical Data Import Guide](docs/IMPORT_DATA.md)
+- [Design System](docs/DESIGN_SYSTEM.md)
+- [Development History](docs/DEVELOPMENT_HISTORY.md)
+- [Changelog](CHANGELOG.md)
+
+## Data Privacy
+
+This repository is intended for portfolio and educational purposes.
+
+- Application data is stored locally using Room Database.
+- Real operational datasets and private community records are excluded from this public repository.
+- Signing keys, passwords, tokens, and other sensitive configuration files must not be committed.
+- The original historical dataset is not distributed with this repository.
+
+## Version Information
+
+| Item                | Value                          |
+| ------------------- | ------------------------------ |
+| Application Version | 2.0.4                          |
+| Version Code        | 7                              |
+| Application ID      | `com.example.sewu_data.batch2` |
+| Minimum SDK         | API 24                         |
+| Target SDK          | API 37                         |
+| Repository          | Public                         |
+
+## Author
+
+**Fikri Cakra**
+
+Android Application Development Portfolio
+
+GitHub: [@Fikricakra](https://github.com/Fikricakra)
+
+---
+
+\<p align="center">   \<b>SEWU DATA — Market Operational Management Application\</b>   \<br />   Built with Kotlin and Jetpack Compose. \</p>
